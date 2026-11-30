@@ -262,6 +262,13 @@ namespace Smoothy.Infrastructure.Migrations
                     b.Property<string>("Phone")
                         .HasColumnType("text");
 
+                    b.Property<string>("TimeZone")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasMaxLength(64)
+                        .HasColumnType("character varying(64)")
+                        .HasDefaultValue("Asia/Jerusalem");
+
                     b.HasKey("Id");
 
                     b.ToTable("Businesses");

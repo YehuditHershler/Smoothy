@@ -11,5 +11,5 @@ public class Business
     public string? Address { get; set; }
     public string? Phone { get; set; }
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
- 
+    public string TimeZone { get; set; } = "Asia/Jerusalem";
 }

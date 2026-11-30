@@ -50,6 +50,9 @@ public class SmoothyDbContext(
 
         modelBuilder.Entity<Appointment>()
             .HasIndex(a => new { a.BusinessId, a.StartTime });
+
+        modelBuilder.Entity<Business>().Property(b => b.TimeZone)
+            .HasMaxLength(64).HasDefaultValue("Asia/Jerusalem");
     }
 }
 
