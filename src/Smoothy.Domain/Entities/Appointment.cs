@@ -16,6 +16,7 @@ public class Appointment : TenantEntity
 
     public Guid? LocationId { get; set; }   // null אם השירות ניתן בבית הלקוחה
     public Location? Location { get; set; }
+    public ServiceLocationType LocationType { get; set; }   // Snapshot: סלון או בית הלקוחה
 
     public DateTime StartTime { get; set; }   // UTC
     public DateTime EndTime { get; set; }     // UTC

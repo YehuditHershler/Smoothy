@@ -44,6 +44,7 @@ builder.Services.AddDbContext<SmoothyDbContext>(options =>
 
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddScoped<ICurrentBusinessProvider, CurrentBusinessProvider>();
+builder.Services.AddScoped<IAvailabilityService, AvailabilityService>();
 
 // --- Identity: ניהול משתמשות וסיסמאות (ללא UI, רק ה-API) ---
 builder.Services
